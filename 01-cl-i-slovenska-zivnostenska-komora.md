@@ -220,7 +220,7 @@ Zákon zvolil model obvyklý pri samosprávnych korporáciách: najvyšší (zas
 
 Výpočet je uzavretý v tom zmysle, že štatút nemôže zriadiť ďalší volený orgán s pôsobnosťou, ktorú zákon zveruje niektorému zo štyroch orgánov. Úrad komory (§ 12), krajské zložky a odvetvové sekcie (§ 13) a stály rozhodcovský súd (§ 14) nie sú volenými orgánmi v zmysle tohto ustanovenia – úrad je výkonným aparátom, krajské zložky a sekcie organizačnými útvarmi a rozhodcovský súd nezávislým orgánom na riešenie sporov. Hoci ich zákon systematicky radí pod spoločný nadpis „Orgány komory“, nemajú postavenie orgánov riadiacich činnosť komory.
 
-Slovné spojenie „činnosť komory riadia“ zdôrazňuje, že riadenie je kolektívne rozdelené medzi uvedené orgány; žiadny z nich nemá všeobecnú pôsobnosť vo všetkých veciach – zostatková pôsobnosť patrí predstavenstvu (§ 8 ods. 3 písm. a)). Text jednotky v zdroji opakuje označenie „§ 6“ na začiatku vety, čo je technická zvláštnosť spracovania na Slov-Lexe bez vplyvu na obsah.
+Slovné spojenie „činnosť komory riadia“ zdôrazňuje, že riadenie je kolektívne rozdelené medzi uvedené orgány; žiadny z nich nemá všeobecnú pôsobnosť vo všetkých veciach – zostatková pôsobnosť patrí predstavenstvu (§ 8 ods. 3 písm. a)).
 
 ### § 7
 
